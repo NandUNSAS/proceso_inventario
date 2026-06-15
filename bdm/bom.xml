@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<businessObjectModel xmlns="http://documentation.bonitasoft.com/bdm-xml-schema/1.0" modelVersion="1.0">
+    <businessObjects>
+        <businessObject qualifiedName="com.company.model.DespachoCD">
+            <fields>
+                <field type="BOOLEAN" length="255" name="cargaConforme" nullable="true" collection="false"/>
+                <field type="TEXT" length="255" name="codigoBarrasLeido" nullable="true" collection="false"/>
+                <field type="TEXT" length="255" name="ubicacionRack" nullable="true" collection="false"/>
+                <field type="TEXT" length="255" name="estadoTracking" nullable="true" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="com.company.model.OrdenCompra">
+            <fields>
+                <field type="TEXT" length="255" name="sku" nullable="false" collection="false"/>
+                <field type="INTEGER" length="255" name="cantidadSugerida" nullable="false" collection="false"/>
+                <field type="INTEGER" length="255" name="cantidadValida" nullable="false" collection="false"/>
+                <field type="TEXT" length="255" name="proveedorId" nullable="false" collection="false"/>
+                <field type="BOOLEAN" length="255" name="proveedorAprobado" nullable="false" collection="false"/>
+                <field type="TEXT" length="255" name="nroOrdenCompra" nullable="true" collection="false"/>
+                <field type="BOOLEAN" length="255" name="aprobada" nullable="true" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+    </businessObjects>
+</businessObjectModel>
